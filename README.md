@@ -4,7 +4,7 @@
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語)
 
-**문의 · Contact · お問い合わせ : gunamis@gmail.com**
+**문의 · Contact · お問い合わせ : gunamis@icloud.com**
 
 **시행일 · Effective date · 施行日 : 2027-01-01**
 
