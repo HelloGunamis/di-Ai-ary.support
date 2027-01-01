@@ -6,6 +6,7 @@
 
 [한국어](#한국어) · [English](#english) · [日本語](#日本語)
 
+**문의 · Contact · お問い合わせ : gunamis@gmail.com**
 ---
 
 ## 한국어
