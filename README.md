@@ -1,5 +1,3 @@
-# di-Ai-ary.support
-
 # di-Ai-ary
 
 **사진 속 하루가 일기가 되는 곳** · **Where the day in your photos becomes a diary** · **写真の中の一日が日記になる場所**
@@ -7,6 +5,9 @@
 [한국어](#한국어) · [English](#english) · [日本語](#日本語)
 
 **문의 · Contact · お問い合わせ : gunamis@gmail.com**
+
+**시행일 · Effective date · 施行日 : 2027-01-01**
+
 ---
 
 ## 한국어
@@ -15,7 +16,7 @@
 di-Ai-ary는 사진의 촬영 시간과 위치로 하루의 여정을 보여 주고, iPhone 안의 Apple Intelligence로 나만의 일기를 써 주는 앱입니다.
 
 ### 지원
-- 문의: **[문의 이메일]**
+- 문의: 맨 위의 메일 주소로 보내 주세요.
 - 질문을 보내실 때 iPhone 모델, iOS 버전, 앱 버전(설정 화면 하단)을 함께 적어 주시면 더 빨리 도와드릴 수 있습니다.
 - 사진·일기 내용은 보내지 않으셔도 됩니다.
 
@@ -27,7 +28,7 @@ di-Ai-ary는 사진의 촬영 시간과 위치로 하루의 여정을 보여 주
 - **데이터를 모두 지우려면?** 앱 설정 > 모든 데이터 지우기를 누르세요.
 
 ### 개인정보 처리방침
-시행일: **[YYYY-MM-DD]**
+시행일은 맨 위에 적혀 있습니다.
 
 **1. 기본 원칙**
 di-Ai-ary는 사진, 일기, 건강 정보를 개발자 서버로 보내지 않습니다. 개발자는 별도의 서버를 운영하지 않으며, 사용자의 개인정보를 수집·판매·공유하지 않습니다. 광고와 분석(트래킹) 도구를 쓰지 않습니다.
@@ -64,7 +65,7 @@ di-Ai-ary는 사진, 일기, 건강 정보를 개발자 서버로 보내지 않�
 이 방침이 바뀌면 이 페이지에 알리고 시행일을 고칩니다.
 
 **9. 문의**
-**[문의 이메일]**
+맨 위의 메일 주소로 보내 주세요.
 
 ---
 
@@ -74,7 +75,7 @@ di-Ai-ary는 사진, 일기, 건강 정보를 개발자 서버로 보내지 않�
 di-Ai-ary shows the journey of your day using the time and location of your photos, and writes a personal diary with Apple Intelligence on your iPhone.
 
 ### Support
-- Contact: **[Contact email]**
+- Contact: please use the email address at the top of this page.
 - Please include your iPhone model, iOS version, and app version (shown at the bottom of Settings) so we can help you faster.
 - You don't need to send your photos or diary entries.
 
@@ -86,7 +87,7 @@ di-Ai-ary shows the journey of your day using the time and location of your phot
 - **How do I delete all my data?** In the app, go to Settings > Erase All Data.
 
 ### Privacy Policy
-Effective date: **[YYYY-MM-DD]**
+The effective date is shown at the top of this page.
 
 **1. Our principle**
 di-Ai-ary does not send your photos, diary entries, or health information to the developer. The developer operates no servers and does not collect, sell, or share your personal information. The app contains no advertising or analytics (tracking) tools.
@@ -123,7 +124,7 @@ The app does not collect personal information from children.
 If this policy changes, we will post the update on this page and revise the effective date.
 
 **9. Contact**
-**[Contact email]**
+Please use the email address at the top of this page.
 
 ---
 
@@ -133,7 +134,7 @@ If this policy changes, we will post the update on this page and revise the effe
 di-Ai-aryは、写真の撮影時刻と位置情報から一日の道のりを表示し、iPhone内のApple Intelligenceであなただけの日記を書くAppです。
 
 ### サポート
-- お問い合わせ：**[お問い合わせメールアドレス]**
+- お問い合わせ：このページ上部のメールアドレスまでご連絡ください。
 - iPhoneの機種、iOSのバージョン、Appのバージョン（設定画面の下部に表示）をお知らせいただくと、よりスムーズに対応できます。
 - 写真や日記の内容をお送りいただく必要はありません。
 
@@ -145,7 +146,7 @@ di-Ai-aryは、写真の撮影時刻と位置情報から一日の道のりを�
 - **すべてのデータを削除するには？** Appの「設定」>「すべてのデータを削除」をタップしてください。
 
 ### プライバシーポリシー
-施行日：**[YYYY-MM-DD]**
+施行日はこのページ上部に記載しています。
 
 **1. 基本方針**
 di-Ai-aryは、写真、日記、ヘルスケア情報を開発者に送信しません。開発者はサーバを運営しておらず、個人情報を収集・販売・共有しません。広告や分析（トラッキング）ツールは使用していません。
@@ -182,4 +183,4 @@ Appの「設定」>「すべてのデータを削除」で、デバイスに保�
 このポリシーを変更する場合は、このページでお知らせし、施行日を更新します。
 
 **9. お問い合わせ**
-**[お問い合わせメールアドレス]**
+このページ上部のメールアドレスまでご連絡ください。
